@@ -5,5 +5,5 @@ import { useStore } from "@/hooks/useStore";
 
 afterEach(() => {
 	cleanup();
-	useStore.setState({ count: 0 });
+	useStore.setState(useStore.getInitialState(), true);
 });

@@ -8,3 +8,4 @@ coverage/
 .idea
 .DS_Store
 .claude
+/.codex-home/

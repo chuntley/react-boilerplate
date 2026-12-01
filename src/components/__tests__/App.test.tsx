@@ -3,25 +3,10 @@ import userEvent from "@testing-library/user-event";
 import { createMemoryRouter, RouterProvider } from "react-router";
 import { expect, it } from "vitest";
 
-import Layout from "@/components/Layout";
-import Count from "@/pages/Count";
-import Home from "@/pages/Home";
-import NotFound from "@/pages/NotFound";
+import { routes } from "@/routes";
 
 const createTestRouter = (initialRoute = "/") =>
-	createMemoryRouter(
-		[
-			{
-				element: <Layout />,
-				children: [
-					{ path: "/", element: <Home /> },
-					{ path: "/count", element: <Count /> },
-					{ path: "*", element: <NotFound /> },
-				],
-			},
-		],
-		{ initialEntries: [initialRoute] },
-	);
+	createMemoryRouter(routes, { initialEntries: [initialRoute] });
 
 it("renders NotFound page for an invalid route", () => {
 	const router = createTestRouter("/invalid-route");

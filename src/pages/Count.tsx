@@ -7,7 +7,7 @@ const Count = () => {
 	return (
 		<section>
 			<h1>Count Page</h1>
-			<button type="button" onClick={() => increment()}>
+			<button type="button" onClick={increment}>
 				Increment
 			</button>
 			<p>Current Count: {count}</p>
