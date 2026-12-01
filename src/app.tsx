@@ -1,10 +1,16 @@
+import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { RouterProvider } from "react-router";
+import { createBrowserRouter } from "react-router";
+import { RouterProvider } from "react-router/dom";
 
-import router from "@/routes";
+import { routes } from "@/routes";
 
 const container = document.getElementById("app");
 if (!container) throw new Error("Failed to find the root element");
-const root = createRoot(container);
+const router = createBrowserRouter(routes);
 
-root.render(<RouterProvider router={router} />);
+createRoot(container).render(
+	<StrictMode>
+		<RouterProvider router={router} />
+	</StrictMode>,
+);

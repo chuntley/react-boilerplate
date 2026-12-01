@@ -4,15 +4,9 @@
 
 ## Installation
 
-Requires Node 22.x, 24.x, 25.x, or 26.x
+Use Node.js 22.12+, 24.x, or 26.x. The `.nvmrc` selects Node.js 26.
 
-Install pnpm (via Corepack, bundled with Node): https://pnpm.io/installation
-
-```bash
-$ corepack enable pnpm
-```
-
-Clone and install dependencies:
+Install [pnpm 12](https://pnpm.io/installation), then clone and install dependencies:
 
 ```bash
 $ git clone git@github.com:chuntley/react-boilerplate.git
